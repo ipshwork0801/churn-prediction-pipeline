@@ -1,0 +1,21 @@
+customer_id,company_name,industry,contract_value,start_date,last_login_days_ago,support_tickets_last_90d,features_used,total_features,nps_score,payment_delays,churned
+1,TechCorp,SaaS,50000,2022-01-15,3,2,8,12,8,0,0
+2,DataFlow Inc,Finance,120000,2021-06-01,45,8,3,12,4,2,1
+3,CloudBase,Healthcare,75000,2022-03-10,1,1,11,12,9,0,0
+4,RetailMax,Retail,30000,2021-12-01,60,12,2,12,3,3,1
+5,FinTech Pro,Finance,200000,2020-08-15,7,3,10,12,7,0,0
+6,HealthSync,Healthcare,90000,2022-05-20,90,15,1,12,2,4,1
+7,ShopEasy,Retail,25000,2023-01-10,2,0,9,12,8,0,0
+8,DataVault,SaaS,150000,2021-03-01,30,6,5,12,5,1,0
+9,MedTech,Healthcare,80000,2022-07-15,75,10,2,12,3,3,1
+10,CloudSales,SaaS,45000,2023-02-01,5,1,10,12,9,0,0
+11,FinanceHub,Finance,110000,2021-09-01,55,9,3,12,4,2,1
+12,RetailPro,Retail,35000,2022-11-15,4,2,8,12,7,0,0
+13,TechBase,SaaS,65000,2022-04-01,85,11,2,12,3,4,1
+14,DataSync,Finance,180000,2020-11-01,8,2,11,12,8,0,0
+15,HealthBase,Healthcare,70000,2022-08-10,65,8,3,12,4,2,1
+16,CloudFlow,SaaS,55000,2023-03-01,2,1,9,12,8,0,0
+17,RetailSync,Retail,28000,2022-01-20,70,10,2,12,3,3,1
+18,FinBase,Finance,130000,2021-07-15,10,2,10,12,7,0,0
+19,MedSync,Healthcare,85000,2022-06-01,80,12,1,12,2,4,1
+20,TechFlow,SaaS,60000,2023-01-15,3,1,9,12,8,0,0
